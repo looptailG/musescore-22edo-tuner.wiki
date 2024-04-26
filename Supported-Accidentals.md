@@ -14,14 +14,13 @@ The following are the lists of every accidental which is supported by this plugi
 ## Gould Arrow Quarter Tone Accidentals
 | Accidental | Name | EDO Steps |
 | ---------- | ---- | --------- |
-| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/03f057c6-de5d-410d-ab16-c4a3017b76f4) | Quarter Flat Arrow Up | -2 |
-| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/6d9233ef-7a94-457f-bd70-5874868417a7) | Quarter Tone Flat Arrow Down | -4 |
-| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/c34427a9-1906-4849-93fa-f68e8ab41927) | Quarter Tone Natural Arrow Up | +1 |
-| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/ad058fc6-47a8-4869-84b0-15ab08024798) | Quarter Tone Natural Arrow Down | -1 |
-| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/bd1a9a12-56dc-4d79-bb8c-bb2f16a31a6a) | Quarter Tone Sharp Arrow Up | +4 |
-| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/a6f765af-29d3-4fc2-bad2-b69a418fce46) | Quarter Tone Sharp Arrow Down | +2 |
-| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/415e1c1d-39b7-4295-92be-ff3391dcb1ea) | Quarter Tone Double Sharp Arrow Up | +7 |
-| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/431efcd1-2c59-4904-8cc9-658b3905b57c) | Quarter Toen Double Sharp Arrow Down | +5 |
-| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/daad1af2-6a2c-4b10-9f03-98859544f15f) | Quarte 
-
-
+| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/03f057c6-de5d-410d-ab16-c4a3017b76f4) | Flat Arrow Up | -2 |
+| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/6d9233ef-7a94-457f-bd70-5874868417a7) | Flat Arrow Down | -4 |
+| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/c34427a9-1906-4849-93fa-f68e8ab41927) | Natural Arrow Up | +1 |
+| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/ad058fc6-47a8-4869-84b0-15ab08024798) | Natural Arrow Down | -1 |
+| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/bd1a9a12-56dc-4d79-bb8c-bb2f16a31a6a) | Sharp Arrow Up | +4 |
+| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/a6f765af-29d3-4fc2-bad2-b69a418fce46) | Sharp Arrow Down | +2 |
+| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/415e1c1d-39b7-4295-92be-ff3391dcb1ea) | Double Sharp Arrow Up | +7 |
+| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/431efcd1-2c59-4904-8cc9-658b3905b57c) | Double Sharp Arrow Down | +5 |
+| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/daad1af2-6a2c-4b10-9f03-98859544f15f) | Double Flat Arrow Up | -5 |
+| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/decf7f19-9781-4eaf-8ba1-fc5e0e800935) | Double Flat Arrow Down | -7 |
