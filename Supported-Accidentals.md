@@ -2,7 +2,7 @@ The following are the lists of every accidental which is supported by this plugi
 
 ## Standard Accidentals
 | Accidental | Name | EDO Steps |
-| ---------- | ---- | --------- |
+| :--------: | ---- | --------: |
 | ![flat](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/5fe008de-b58c-4ad4-bec7-51449c2050f4) | Flat | -3 |
 | ![natural](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/c6cdc0e1-6771-4f82-b4b7-b6d1fdfe0b35) | Natural | 0 |
 | ![sharp](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/8d63ed6d-6495-4f73-a4f5-2c2dde707008) | Sharp | +3 |
@@ -13,7 +13,7 @@ The following are the lists of every accidental which is supported by this plugi
 
 ## Gould Arrow Quarter Tone Accidentals
 | Accidental | Name | EDO Steps |
-| ---------- | ---- | --------- |
+| :--------: | ---- | --------: |
 | ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/03f057c6-de5d-410d-ab16-c4a3017b76f4) | Flat Arrow Up | -2 |
 | ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/6d9233ef-7a94-457f-bd70-5874868417a7) | Flat Arrow Down | -4 |
 | ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/c34427a9-1906-4849-93fa-f68e8ab41927) | Natural Arrow Up | +1 |
