@@ -11,7 +11,7 @@ The following are the lists of every accidental which is supported by this plugi
 | ![naturalFlat](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/a1bcec2e-4a47-47be-ae89-c88b22b38cea) | Natural Flat | -3 |
 | ![naturalSharp](https://github.com/looptailG/musescore-31edo-tuner/assets/99362337/35321944-a830-40e2-9dc0-57757ad66f0f) | Natural Sharp | +3 |
 
-## Gould Arrow Quarter Tone Accidentals
+## Gould Arrow Quartertone Accidentals
 | Accidental | Name | EDO Steps |
 | :--------: | ---- | --------: |
 | ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/03f057c6-de5d-410d-ab16-c4a3017b76f4) | Flat Arrow Up | -2 |
