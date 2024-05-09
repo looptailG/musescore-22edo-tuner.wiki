@@ -28,13 +28,23 @@ The following are the lists of every accidental which is supported by this plugi
 ## Extended Helmholtz-Ellis Accidentals
 | Accidental | Name | EDO Steps |
 | :--------: | ---- | --------: |
+| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/0cdfe334-4f6b-471a-ae83-c61071149545) | Double Flat Two Arrows Down | -8 |
 | ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/a97c5690-de6e-4fe9-b60b-d7c43b27eb56) | Double Flat One Arrow Down | -7 |
 | ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/aa908c27-5842-4757-9782-690df03165bd) | Double Flat One Arrow Up | -5 |
+| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/e4848913-c121-48e7-9b1c-daf55017e802) | Flat Two Arrows Down | -5 |
+| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/24f4b129-eb42-4123-9518-e59ef0dff99c) | Double Flat Two Arrows Up | -4 |
 | ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/6f8db7ab-4e0d-4a78-b162-2c15bdb08a5f) | Flat One Arrow Down | -4 |
 | ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/b0f06fea-0c03-4f0b-aae8-59b9b2f84d9a) | Flat One Arrow Up | -2 |
+| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/dfce4d7f-d8ff-4648-8e30-19cb297d4f84) | Natural Two Arrows Down | -2 |
+| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/4eeef727-88bf-4521-979d-3bbd9ea21c81) | Flat Two Arrows Up | -1 |
 | ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/0e20cdd9-0e0c-4be6-8223-d895e09d1e60) | Natural One Arrow Down | -1 |
 | ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/c9e9bbfb-5174-49d7-988b-d1cbb473f591) | Natural One Arrow Up | +1 |
+| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/48cb2adb-ca70-478a-a9a7-6eab9d6c73a7) | Sharp Two Arrows Down | +1 |
+| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/5add6e7b-f313-4a12-962d-d4c0dafdfb8e) | Natural Two Arows Up | +2 |
 | ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/96ed2418-15cc-42a4-b110-d6b583e96568) | Sharp One Arrow Down | +2 |
 | ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/936d76ec-dcb3-4180-9e9c-95baf7842fe7) | Sharp One Arrow Up | +4 |
+| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/b47e931e-942d-4699-9087-570fc925d244) | Double Sharp Two Arrows Down | +4 |
+| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/b7514c04-10b3-45b2-95f2-61d6a036cdf3) | Sharp Two Arrows Up | +5 |
 | ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/268bb795-9ead-4843-a156-84fd964cb4d6) | Double Sharp One Arrow Down | +5 |
 | ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/ffa09cfb-a03f-4ae9-9c62-751abc5fff1c) | Double Sharp One Arrow Up | +7 |
+| ![image](https://github.com/looptailG/musescore-22edo-tuner/assets/99362337/89f15d7a-c12e-4733-ac27-a7e37fd8c8c9) | Double Sharp Two Arrows Up | +8 |
